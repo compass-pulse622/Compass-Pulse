@@ -1,0 +1,6 @@
+{
+  "name": "Website Directory",
+  "description": "A clean, minimal, curated website directory with live search, category filtering, English/Arabic RTL switching, light/dark mode, and detailed website previews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
